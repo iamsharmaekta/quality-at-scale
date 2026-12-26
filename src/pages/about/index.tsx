@@ -2,7 +2,7 @@ import type {ReactNode} from 'react';
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 import AboutPageLayout from '@site/src/components/AboutPageLayout';
-import {backgroundEntries, careerHighlights} from '@site/src/data/aboutProfile';
+import {backgroundEntries, careerHighlights, leadershipImpact} from '@site/src/data/aboutProfile';
 import {aboutTabs, type AboutTabId} from '@site/src/data/sectionNav';
 import CredentialsTab from './_credentials-tab';
 import CareerTimeline from './_career-timeline';
@@ -30,6 +30,13 @@ function AboutTab(): ReactNode {
         Automation and CI/CD adoption support that release confidence.
       </p>
 
+      <h3 className={styles.tabSectionTitle}>Leadership impact</h3>
+      <ul>
+        {leadershipImpact.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+
       <h3 className={styles.tabSectionTitle}>How I Lead</h3>
       <p>
         Engineering excellence comes from combining strong technical practices with empowered teams,
@@ -51,8 +58,7 @@ function AboutTab(): ReactNode {
         system.
       </p>
       <p>
-        If my perspective resonates, Advisory is how we work together; Insights is how I share what
-        I learn.
+        Insights is how I share what I learn. Advisory is available if a conversation would help.
       </p>
     </div>
   );

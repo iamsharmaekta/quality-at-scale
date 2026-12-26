@@ -129,7 +129,7 @@ export const advisoryEngagementModels: AdvisoryEngagementModel[] = [
 ];
 
 export const advisoryCtaText =
-  'I advise on Quality Engineering strategy, operating models, and release confidence. Tell me your context and we can decide if a short conversation is useful.';
+  'Tell me your context and we can decide if a short conversation is useful.';
 
 export const contactIntro =
   'Interested in advisory work, speaking, or a Quality Engineering conversation? Reach out with your context.';

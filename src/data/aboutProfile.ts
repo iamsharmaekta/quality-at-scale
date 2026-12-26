@@ -92,6 +92,21 @@ export const careerHighlights: string[] = [
   'Partners with Platform Engineering and Site Reliability Engineering on platform resilience and production stability',
 ];
 
+export const leadershipScale: string[] = [
+  '14+ years',
+  '50+ Quality Engineers',
+  '15+ Agile squads',
+  'Australia, India, and Vietnam',
+];
+
+export const leadershipImpact: string[] = [
+  'Leads 50+ Quality Engineers across Australia, India, and Vietnam, supporting 15+ Agile squads',
+  'Owns Quality Engineering strategy, governance, delivery metrics, and executive reporting',
+  'Uses automation strategy and CI/CD adoption to improve release readiness',
+  'Partners with Platform Engineering and Site Reliability Engineering on resilience and production stability',
+  'At Accenture, led Quality Engineering and release management across transformation programs in banking, telecommunications, utilities, mining, and government',
+];
+
 export const backgroundEntries: BackgroundEntry[] = [
   {
     period: 'Sep 2021 – Present',

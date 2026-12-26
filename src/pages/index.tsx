@@ -6,6 +6,8 @@ import HomepageIdentity from '@site/src/components/HomepageIdentity';
 import HomepagePillars from '@site/src/components/HomepagePillars';
 import HomepageBottom from '@site/src/components/HomepageBottom';
 import {
+  leadershipScale,
+  linkedInProfileUrl,
   profileCardBio,
   profileHeroBio,
   profileName,
@@ -29,12 +31,17 @@ export default function Home(): ReactNode {
                 {profileHeroBio} Quality at Scale is the publication for Quality Engineering
                 strategy, delivery at scale, and AI assurance.
               </p>
+              <ul className="gain-hero__scale" aria-label="Leadership scale">
+                {leadershipScale.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
               <div className="gain-hero__buttons">
-                <Link className="gain-btn-primary" to="/advisory">
-                  Advisory
-                </Link>
-                <Link className="gain-btn-outline" to="/about">
+                <Link className="gain-btn-primary" to="/about">
                   About me
+                </Link>
+                <Link className="gain-btn-outline" to="/advisory">
+                  Advisory
                 </Link>
               </div>
               <p className="gain-hero__footnote">
@@ -52,9 +59,18 @@ export default function Home(): ReactNode {
               />
               <p className="gain-hero__profile-name">{profileName}</p>
               <p className="gain-hero__profile-bio">{profileCardBio}</p>
-              <Link className="gain-hero__profile-link" to="/about">
-                About me →
-              </Link>
+              <div className="gain-hero__profile-links">
+                <Link className="gain-hero__profile-link" to="/about">
+                  About me →
+                </Link>
+                <a
+                  className="gain-hero__profile-link"
+                  href={linkedInProfileUrl}
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  LinkedIn
+                </a>
+              </div>
             </aside>
           </div>
         </div>
