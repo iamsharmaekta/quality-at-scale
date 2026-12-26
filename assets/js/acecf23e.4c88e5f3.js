@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[1903],{1912(a){a.exports=JSON.parse('{"blogBasePath":"/insights","blogTitle":"Insights","authorsListPath":"/insights/authors"}')}}]);

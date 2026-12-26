@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[1235],{88552(a){a.exports=JSON.parse('{"name":"docusaurus-plugin-content-pages","id":"default"}')}}]);

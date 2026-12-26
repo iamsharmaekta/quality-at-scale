@@ -1,0 +1,1 @@
+(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[5741],{45741(){}}]);

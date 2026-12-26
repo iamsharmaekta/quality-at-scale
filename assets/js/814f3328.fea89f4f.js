@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[7472],{55513(a){a.exports=JSON.parse('{"title":"Recent posts","items":[]}')}}]);
