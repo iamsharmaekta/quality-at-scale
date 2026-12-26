@@ -18,6 +18,13 @@ const pillars = [
     color: 'green',
   },
   {
+    icon: '⚙',
+    title: 'Automation',
+    description: 'Ownership, CI/CD, and release evidence from automated checks.',
+    to: '/insights',
+    color: 'purple',
+  },
+  {
     icon: '◇',
     title: 'AI Assurance',
     description: 'Evaluation, reliability, and assurance for AI-powered applications and agents.',
@@ -34,8 +41,8 @@ export default function HomepagePillars(): ReactNode {
           <div className="gain-home-pillars__intro">
             <h2>Core Domains</h2>
             <p>
-              Where this publication focuses: Quality Leadership, testing at scale, and AI assurance.{' '}
-              <Link to="/automation">Automation</Link> is one capability inside that system.
+              Where this publication focuses: Quality Leadership, testing at scale, automation, and AI
+              assurance.
             </p>
           </div>
         </div>
