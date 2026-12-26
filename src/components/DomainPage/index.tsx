@@ -36,6 +36,22 @@ export default function DomainPage({config}: DomainPageProps): ReactNode {
         </div>
       </div>
 
+      {config.relatedPages && config.relatedPages.length > 0 ? (
+        <div className={styles.tabBox}>
+          <h2 className={styles.tabBoxTitle}>{config.relatedHeading ?? 'Related pages'}</h2>
+          {config.relatedIntro ? <p className={styles.exploreIntro}>{config.relatedIntro}</p> : null}
+          <div className={styles.exploreGrid}>
+            {config.relatedPages.map((page) => (
+              <Link key={page.to} to={page.to} className={styles.exploreTile}>
+                <h3 className={styles.exploreTileTitle}>{page.title}</h3>
+                <p className={styles.exploreTileDesc}>{page.description}</p>
+                <span className={styles.exploreTileLink}>Explore →</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      ) : null}
+
       <div className={styles.ctaBox}>
         <p>{config.ctaText}</p>
         <Link to="/advisory" className={styles.ctaLink}>

@@ -18,15 +18,15 @@ export type AdvisoryEngagementModel = {
 };
 
 export const servicesLead =
-  'I advise technology and Quality Engineering leaders when quality strategy, automation, and release confidence must hold up across regulated delivery, distributed teams, and production.';
+  'I advise technology and Quality Engineering leaders when quality strategy, operating models, and release confidence must hold up across regulated delivery, distributed teams, and production.';
 
 export const servicesWhenToEngage =
-  'Engage when QA is still treated as a late-stage activity, automation is fragmented, or release confidence depends on heroics rather than an operating model.';
+  'Engage when QA is still treated as a late-stage activity, release confidence depends on heroics, or automation is fragmented inside an unclear operating model.';
 
 export const servicesProofOutcomes: string[] = [
   'Leads a distributed team of 50+ Quality Engineers across Australia, India, and Vietnam',
   'Supports 15+ Agile squads across customer-facing and enterprise technology platforms',
-  '14+ years in Quality Engineering, automation, and technology transformation',
+  '14+ years in Quality Engineering and technology transformation',
 ];
 
 export const advisoryServices: AdvisoryService[] = [
@@ -38,9 +38,9 @@ export const advisoryServices: AdvisoryService[] = [
   },
   {
     icon: '⚙',
-    title: 'Automation strategy and CI/CD adoption',
+    title: 'Automation as a release-confidence capability',
     description:
-      'I help leadership move from isolated automation effort to CI/CD-aligned practices that improve release readiness and confidence in software changes.',
+      'I help leadership decide automation scope, ownership, and CI/CD fit so automated checks improve release readiness and confidence in software changes.',
   },
   {
     icon: '◎',
@@ -87,13 +87,13 @@ export const advisoryCaseStudies: AdvisoryCaseStudy[] = [
   {
     title: 'Automation and CI/CD adoption',
     outcome:
-      'Drives automation strategy and CI/CD adoption to improve delivery efficiency, release readiness, and confidence in software changes',
+      'Uses automation strategy and CI/CD adoption to improve delivery efficiency, release readiness, and confidence in software changes',
     domain: 'automation',
   },
   {
     title: 'Enterprise transformation programs',
     outcome:
-      'Led Quality Engineering, automation, and release management across large-scale transformation programs in banking, telecommunications, utilities, mining, and government',
+      'Led Quality Engineering and release management across large-scale transformation programs in banking, telecommunications, utilities, mining, and government',
     domain: 'transformation',
   },
 ];
@@ -129,7 +129,7 @@ export const advisoryEngagementModels: AdvisoryEngagementModel[] = [
 ];
 
 export const advisoryCtaText =
-  'I advise on Quality Engineering strategy, automation, and release confidence. Tell me your context and we can decide if a short conversation is useful.';
+  'I advise on Quality Engineering strategy, operating models, and release confidence. Tell me your context and we can decide if a short conversation is useful.';
 
 export const contactIntro =
   'Interested in advisory work, speaking, or a Quality Engineering conversation? Reach out with your context.';

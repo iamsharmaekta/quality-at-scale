@@ -1,7 +1,6 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import clearCacheBeforeStartPlugin from './plugins/clearCacheBeforeStart';
 import rehypeWrapTables from './plugins/rehypeWrapTables.mjs';
 import createFeedItems from './plugins/createFeedItems.mjs';
 
@@ -41,7 +40,7 @@ const config: Config = {
           showReadingTime: true,
           blogTitle: 'Insights',
           blogDescription:
-            'Quality Engineering strategy, test automation, testing at scale, and AI quality perspectives for engineering leaders.',
+            'Quality Engineering strategy, delivery at scale, and AI assurance perspectives for engineering leaders.',
           blogSidebarCount: 0,
           feedOptions: {
             type: ['rss', 'atom'],
@@ -63,7 +62,7 @@ const config: Config = {
     ],
   ],
 
-  plugins: [clearCacheBeforeStartPlugin],
+  plugins: ['./plugins/clearCacheBeforeStart.mjs', './plugins/assertNoDraftsInBuild.mjs'],
 
   themes: [
     '@docusaurus/theme-mermaid',
@@ -100,11 +99,7 @@ const config: Config = {
         src: 'img/logo.svg',
       },
       items: [
-        {to: '/strategy', label: 'Strategy', position: 'left'},
-        {to: '/automation', label: 'Automation', position: 'left'},
-        {to: '/scale', label: 'Scale', position: 'left'},
-        {to: '/ai-quality', label: 'AI Quality', position: 'left'},
-        {to: '/playbooks', label: 'Playbooks', position: 'left'},
+        {to: '/strategy', label: 'Quality Leadership', position: 'left'},
         {to: '/insights', label: 'Insights', position: 'left'},
         {to: '/advisory', label: 'Advisory', position: 'left'},
         {to: '/about', label: 'About', position: 'left'},
@@ -116,11 +111,9 @@ const config: Config = {
         {
           title: 'Quality at Scale',
           items: [
-            {label: 'Strategy', to: '/strategy'},
+            {label: 'Quality Leadership', to: '/strategy'},
             {label: 'Automation', to: '/automation'},
-            {label: 'Scale', to: '/scale'},
-            {label: 'AI Quality', to: '/ai-quality'},
-            {label: 'Playbooks', to: '/playbooks'},
+            {label: 'AI Assurance', to: '/ai-quality'},
           ],
         },
         {
@@ -129,7 +122,6 @@ const config: Config = {
             {label: 'Insights', to: '/insights'},
             {label: 'Advisory', to: '/advisory'},
             {label: 'About', to: '/about'},
-            {label: 'Insights', to: '/insights'},
           ],
         },
         {

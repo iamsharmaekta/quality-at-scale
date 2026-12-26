@@ -37,12 +37,14 @@ npm run typecheck
 npm run deploy
 ```
 
-This builds the site and pushes `gh-pages`. Custom domain: `ektasharma.dev` (`static/CNAME`).
+This builds the site and pushes `gh-pages` through the `github.com-ekta` SSH host as Ekta Sharma. Custom domain: `ektasharma.dev` (`static/CNAME`).
+
+Insights and library files with `draft: true` stay visible in local `npm start`. Production `build` and `deploy` exclude them, and the build fails if any draft page, sitemap entry, search hit, or draft markup is present in the output.
 
 ## Site structure
 
 | Path | Purpose |
 | --- | --- |
-| `src/pages/` | Home, About, Advisory, dummy domain landings |
-| `docs/insights/` | Insights blog posts (`/insights`) |
+| `src/pages/` | Home, About, Advisory, Quality Leadership (`/strategy`), Automation, AI Assurance |
+| `docs/insights/` | Insights blog posts (`/insights`). Drafts (`draft: true`) are local-only and never published. |
 | `static/CNAME` | Custom domain (`ektasharma.dev`) |

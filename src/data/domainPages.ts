@@ -3,6 +3,12 @@ export type DomainCoverageArea = {
   description: string;
 };
 
+export type DomainRelatedPage = {
+  title: string;
+  description: string;
+  to: string;
+};
+
 export type DomainPageConfig = {
   id: string;
   path: string;
@@ -11,6 +17,9 @@ export type DomainPageConfig = {
   whenToUse: string;
   meaningParagraphs: string[];
   coverageAreas: DomainCoverageArea[];
+  relatedHeading?: string;
+  relatedIntro?: string;
+  relatedPages?: DomainRelatedPage[];
   ctaText: string;
 };
 
@@ -18,87 +27,89 @@ export const domainPages: Record<string, DomainPageConfig> = {
   strategy: {
     id: 'strategy',
     path: '/strategy',
-    title: 'Quality Engineering Strategy',
+    title: 'Quality Leadership',
     subtitle:
-      'How enterprises move from traditional QA to Quality Engineering: operating models, governance, metrics, and release confidence.',
+      'Strategy, operating models, governance, and release confidence for enterprise Quality Engineering.',
     whenToUse:
-      'This section will publish strategy notes, operating-model guidance, and leadership playbooks. Articles are forthcoming.',
+      'This section will publish leadership notes on strategy, operating models, governance, and how leaders know a release is ready. Articles are forthcoming.',
     meaningParagraphs: [
-      'Quality Engineering Strategy is the work of making quality a delivery capability: who owns it, how it is governed, and how leaders know a release is ready.',
-      'The focus is enterprise transformation, not a catalogue of test cases. Strategy, operating models, and measurement have to survive distributed teams and regulated delivery.',
+      'Quality Leadership is the work of making quality a delivery capability: who owns it, how it is governed, and how leaders know a release is ready.',
+      'Strategy, operating models, governance, and release confidence have to survive distributed teams and regulated delivery. Automation and AI Assurance sit under this story as capabilities that serve those outcomes.',
     ],
     coverageAreas: [
-      {title: 'Enterprise Quality Engineering', description: 'Quality as an engineering system across the delivery lifecycle.'},
+      {title: 'Quality Engineering strategy', description: 'How quality becomes a delivery capability across the lifecycle.'},
+      {title: 'Operating models', description: 'Roles, decision rights, and ways of working across squads and platforms.'},
+      {title: 'Governance', description: 'Standards, evidence, and accountability that leaders can inspect.'},
+      {title: 'Release confidence', description: 'Risk, coverage, metrics, and go-live decisions leaders can defend.'},
       {title: 'QA to QE transformation', description: 'How organisations move from late-stage testing to embedded quality ownership.'},
-      {title: 'Testing operating models', description: 'Roles, decision rights, and ways of working across squads and platforms.'},
-      {title: 'Quality governance', description: 'Standards, evidence, and accountability that leaders can inspect.'},
-      {title: 'Enterprise testing strategy', description: 'Risk, coverage, and release criteria for complex portfolios.'},
       {title: 'Quality metrics and KPIs', description: 'Measures that inform executive decisions and release confidence.'},
       {title: 'Risk-based testing', description: 'Where to spend scarce testing effort when everything cannot be tested equally.'},
-      {title: 'Testing maturity models', description: 'A practical view of capability, not a certification score.'},
+      {title: 'Testing maturity', description: 'A practical view of capability across teams, platforms, and the estate.'},
+    ],
+    relatedHeading: 'Capabilities under this leadership story',
+    relatedIntro:
+      'Automation and AI Assurance are part of Quality Leadership. They support release confidence once strategy, ownership, and governance are clear.',
+    relatedPages: [
+      {
+        title: 'Automation',
+        description: 'How automation and CI/CD support release confidence, ownership, and maintainable delivery.',
+        to: '/automation',
+      },
+      {
+        title: 'AI Assurance',
+        description: 'Evaluation, reliability, and assurance for AI-powered applications and agents.',
+        to: '/ai-quality',
+      },
     ],
     ctaText:
-      'If you are reshaping Quality Engineering strategy or operating models, Advisory is the place to start a conversation.',
+      'If you are reshaping Quality Engineering strategy, operating models, or release governance, Advisory is the place to start a conversation.',
   },
   automation: {
     id: 'automation',
     path: '/automation',
-    title: 'Test Automation',
+    title: 'Automation',
     subtitle:
-      'Automation architecture, CI/CD integration, and the engineering practices that make automated testing reliable at enterprise scale.',
+      'How Quality Engineering leaders use automation and CI/CD to raise release confidence, with ownership, investment, and risk made explicit.',
     whenToUse:
-      'This section will publish automation architecture notes, tool comparisons, and implementation guides. Articles are forthcoming.',
+      'This section will publish leadership notes on automation scope, ownership, and how automated checks support release decisions. Articles are forthcoming.',
     meaningParagraphs: [
-      'Test automation is an engineering system: architecture, data, environments, pipelines, and ownership. Tools matter, and so do the trade-offs around them.',
-      'The publication will cover practical automation design for teams that have to run it in CI/CD, not only in a local demo.',
+      'Automation is one capability inside Quality Engineering. It earns its place when it improves release confidence, shortens feedback, and stays owned by the teams that ship.',
+      'The publication will cover the leadership decisions around automation: what to automate, who owns it, how it runs in CI/CD, and how leaders know the signal is trustworthy. Tools remain supporting detail.',
     ],
     coverageAreas: [
-      {title: 'Automation architecture', description: 'How frameworks, services, and pipelines fit together.'},
-      {title: 'Playwright, Selenium, and Cypress', description: 'Enterprise considerations and trade-offs, not tool evangelism.'},
-      {title: 'API and contract testing', description: 'Service-level confidence beyond the user interface.'},
-      {title: 'BDD and Cucumber', description: 'Where shared language helps, and where it becomes ceremony.'},
-      {title: 'CI/CD integration', description: 'Automation that runs as part of delivery, not beside it.'},
-      {title: 'Test data and service virtualisation', description: 'Controlling dependencies so tests stay deterministic.'},
-      {title: 'Automation frameworks', description: 'Design choices that keep suites maintainable as systems grow.'},
-      {title: 'Flaky test management', description: 'Treating instability as an engineering defect.'},
+      {title: 'Automation ownership', description: 'Who decides scope, who maintains the suite, and how squads stay accountable for the signal.'},
+      {title: 'Investment and scope', description: 'Where automation is worth the cost, and where manual or exploratory work still carries the risk.'},
+      {title: 'Release evidence', description: 'How automated checks contribute to go-live decisions leaders can defend.'},
+      {title: 'CI/CD integration', description: 'Automation that runs as part of delivery and informs the pipeline.'},
+      {title: 'Maintainable automation systems', description: 'Design choices that keep suites useful as products, teams, and platforms grow.'},
+      {title: 'Service-level confidence', description: 'API and contract checks that prove behaviour beyond the user interface.'},
+      {title: 'Environments and test data', description: 'Controlling dependencies so automated results stay reliable enough to trust.'},
+      {title: 'Signal reliability', description: 'Treating flaky or noisy automation as a leadership and engineering defect.'},
+      {title: 'Tool choices', description: 'Playwright, Selenium, Cypress, and similar tools considered after ownership, scope, and pipeline fit are clear.'},
+    ],
+    relatedHeading: 'Part of Quality Leadership',
+    relatedIntro:
+      'Automation sits under Quality Leadership: strategy, operating models, governance, and release confidence.',
+    relatedPages: [
+      {
+        title: 'Quality Leadership',
+        description: 'Strategy, operating models, governance, and release confidence.',
+        to: '/strategy',
+      },
     ],
     ctaText:
-      'If automation is fragmented or disconnected from CI/CD, Advisory is the place to start a conversation.',
-  },
-  scale: {
-    id: 'scale',
-    path: '/scale',
-    title: 'Testing at Scale',
-    subtitle:
-      'Enterprise regression, multi-squad delivery, distributed teams, and the quality practices that keep release confidence intact as systems grow.',
-    whenToUse:
-      'This section will publish guidance on testing across squads, platforms, and distributed teams. Articles are forthcoming.',
-    meaningParagraphs: [
-      'Testing at Scale is the problem of keeping quality coherent when many teams, services, and locations ship into one enterprise estate.',
-      'The work includes regression strategy, release readiness, microservices, and the operating rhythm that stops quality becoming a bottleneck at the end.',
-    ],
-    coverageAreas: [
-      {title: 'Enterprise regression testing', description: 'What must still be proven when the estate is too large for exhaustive retesting.'},
-      {title: 'Multiple Agile squads', description: 'Quality ownership and integration across independently delivering teams.'},
-      {title: 'Distributed testing teams', description: 'Standards and collaboration across locations and vendors.'},
-      {title: 'Performance and resilience', description: 'Non-functional confidence for systems that have to stay up.'},
-      {title: 'Microservices and event-driven testing', description: 'Contracts, integration, and failure modes beyond the UI.'},
-      {title: 'Release readiness', description: 'Evidence, risk, and go-live decisions leaders can defend.'},
-      {title: 'Continuous testing', description: 'Quality signals that arrive during delivery, not after it.'},
-    ],
-    ctaText:
-      'If quality is fragmenting across squads or locations, Advisory is the place to start a conversation.',
+      'If automation is fragmented, poorly owned, or disconnected from release decisions, Advisory is the place to start a conversation.',
   },
   'ai-quality': {
     id: 'ai-quality',
     path: '/ai-quality',
-    title: 'AI Quality Engineering',
+    title: 'AI Assurance',
     subtitle:
       'How to test, evaluate, and assure AI-powered applications: reliability, safety, repeatability, and business outcomes.',
     whenToUse:
       'This section will publish AI testing and evaluation methods. It is an editorial topic for the publication. Articles are forthcoming.',
     meaningParagraphs: [
-      'AI Quality Engineering covers more than checking whether a model produced expected text. It includes dataset quality, evaluation, retrieval, agent workflows, guardrails, and production observability.',
+      'AI Assurance covers more than checking whether a model produced expected text. It includes dataset quality, evaluation, retrieval, agent workflows, guardrails, and production observability.',
       'The publication will treat proven practices and emerging approaches separately, and will stay grounded in system behaviour rather than demo output.',
     ],
     coverageAreas: [
@@ -109,31 +120,17 @@ export const domainPages: Record<string, DomainPageConfig> = {
       {title: 'AI observability', description: 'Production signals that show whether an AI system is still behaving as intended.'},
       {title: 'Continuous evaluation', description: 'Regression and CI/CD integration for AI systems that change often.'},
     ],
+    relatedHeading: 'Part of Quality Leadership',
+    relatedIntro:
+      'AI Assurance sits under Quality Leadership: strategy, operating models, governance, and release confidence.',
+    relatedPages: [
+      {
+        title: 'Quality Leadership',
+        description: 'Strategy, operating models, governance, and release confidence.',
+        to: '/strategy',
+      },
+    ],
     ctaText:
       'If you are assuring AI-powered applications and need a quality conversation, Advisory is the place to start.',
-  },
-  playbooks: {
-    id: 'playbooks',
-    path: '/playbooks',
-    title: 'Playbooks & Frameworks',
-    subtitle:
-      'Reusable Quality Engineering methodologies: operating models, reference architectures, maturity models, and release readiness.',
-    whenToUse:
-      'Downloadable playbooks and reference frameworks will be published here. The first set is forthcoming.',
-    meaningParagraphs: [
-      'Playbooks are the reusable artefacts behind the publication: operating models, reference architectures, and decision frameworks that teams can adapt.',
-      'They will be written for enterprise use, with trade-offs and constraints made explicit.',
-    ],
-    coverageAreas: [
-      {title: 'Enterprise Test Automation Reference Architecture', description: 'A target shape for automation that has to run in CI/CD.'},
-      {title: 'Quality Engineering Operating Model', description: 'Roles, governance, and ways of working for enterprise QE.'},
-      {title: 'Enterprise Testing Strategy', description: 'A structured approach to risk, coverage, and release evidence.'},
-      {title: 'Test Automation Maturity Model', description: 'A practical view of automation capability over time.'},
-      {title: 'Banking Release Readiness Framework', description: 'Evidence and decision criteria for regulated releases.'},
-      {title: 'AI Evaluation Reference Architecture', description: 'How evaluation, guardrails, and observability fit together.'},
-      {title: 'Quality Engineering KPI Framework', description: 'Measures that support leadership decisions.'},
-    ],
-    ctaText:
-      'If you want to discuss a Quality Engineering playbook or operating model, Advisory is the place to start.',
   },
 };

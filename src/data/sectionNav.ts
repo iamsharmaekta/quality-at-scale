@@ -1,5 +1,5 @@
 export const aboutSubtitle =
-  'Quality Engineering and Testing Transformation Leader: strategy, automation, and release confidence across complex enterprise environments.';
+  'Quality Engineering and Testing Transformation Leader: strategy, governance, and release confidence across complex enterprise environments.';
 
 export const advisorySubtitle =
   'Advisory for technology leaders who need Quality Engineering practices that hold up in regulated delivery, distributed teams, and production.';

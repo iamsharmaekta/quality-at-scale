@@ -12,7 +12,7 @@ const capabilities = [
   {
     letter: 'E',
     name: 'Engineering',
-    keywords: 'Automation, CI/CD, release confidence',
+    keywords: 'Delivery capability, CI/CD, release confidence',
     color: 'a',
   },
   {
@@ -24,7 +24,7 @@ const capabilities = [
   {
     letter: 'F',
     name: 'Future',
-    keywords: 'AI quality, evaluation, emerging practice',
+    keywords: 'AI assurance, evaluation, emerging practice',
     color: 'n',
   },
 ] as const;
@@ -39,8 +39,8 @@ export default function HomepageIdentity(): ReactNode {
               <h2>Editorial identity</h2>
               <p className="gain-home-system__title">Quality at Scale</p>
               <p className="gain-home-system__subtitle">
-                Engineering Quality. Building Confidence at Scale. Strategy, automation, and
-                assurance for enterprise delivery.
+                Engineering Quality. Building Confidence at Scale. Strategy, assurance, and
+                delivery capability for enterprise quality in the AI era.
               </p>
             </div>
             <Link to="/insights" className="gain-home-system__view-all">

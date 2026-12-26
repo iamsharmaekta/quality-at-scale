@@ -34,7 +34,7 @@ export const INSIGHT_TAG_GROUPS: TagGroup[] = [
       {id: 'qe-strategy', label: 'QE Strategy', to: tagTo('qe-strategy')},
       {id: 'test-automation', label: 'Automation', to: tagTo('test-automation')},
       {id: 'testing-at-scale', label: 'Testing at Scale', to: tagTo('testing-at-scale')},
-      {id: 'ai-quality', label: 'AI Quality', to: tagTo('ai-quality')},
+      {id: 'ai-quality', label: 'AI Assurance', to: tagTo('ai-quality')},
       {id: 'playbooks-frameworks', label: 'Playbooks', to: tagTo('playbooks-frameworks')},
     ],
   },

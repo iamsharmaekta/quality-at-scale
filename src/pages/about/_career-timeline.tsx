@@ -9,7 +9,7 @@ const TIMELINE_END = 2026;
 const tierLabels: Record<BackgroundEntry['timeline']['tier'], string> = {
   engineering: 'Quality engineering',
   senior: 'Senior practice',
-  architect: 'Automation leadership',
+  architect: 'Delivery leadership',
   enterprise: 'Quality Engineering leadership',
 };
 

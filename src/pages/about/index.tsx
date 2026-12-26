@@ -14,7 +14,7 @@ function AboutTab(): ReactNode {
       <h2 className={styles.tabBoxTitle}>About</h2>
       <p>
         I am a Quality Engineering and Technology Transformation leader with 14+ years of experience
-        leading quality strategy, automation, and delivery transformation across highly regulated
+        leading quality strategy, operating models, and delivery transformation across highly regulated
         banking organisations in Australia, the UAE, and India.
       </p>
       <p>
@@ -26,8 +26,8 @@ function AboutTab(): ReactNode {
         My focus is on building scalable engineering capabilities, strengthening delivery governance,
         and embedding quality throughout the software delivery lifecycle. I work closely with
         technology and business leaders, Platform Engineering, and Site Reliability Engineering
-        teams to improve release confidence, automation adoption, platform resilience, and
-        operational performance.
+        teams to improve release confidence, platform resilience, and operational performance.
+        Automation and CI/CD adoption support that release confidence.
       </p>
 
       <h3 className={styles.tabSectionTitle}>How I Lead</h3>
@@ -37,17 +37,18 @@ function AboutTab(): ReactNode {
       </p>
       <ul>
         <li>Engineering strategy, operating models, and governance</li>
-        <li>Automation frameworks, CI/CD adoption, and continuous improvement</li>
         <li>Engineering metrics, delivery performance, and executive reporting</li>
         <li>Distributed team leadership, coaching, and capability development</li>
-        <li>Vendor management, offshore delivery, and cross-functional collaboration</li>
         <li>Risk management, regulatory compliance, and operational resilience</li>
+        <li>Vendor management, offshore delivery, and cross-functional collaboration</li>
+        <li>Automation and CI/CD adoption as one capability supporting release confidence</li>
       </ul>
 
       <h3 className={styles.tabSectionTitle}>Why This Exists</h3>
       <p>
-        This site is where I publish Quality Engineering strategy, automation practice, testing at
-        scale, and AI quality perspectives for engineering leaders and practitioners.
+        This site is where I publish Quality Engineering strategy, delivery at scale, and AI
+        assurance perspectives for engineering leaders. Automation practice is one part of that
+        system.
       </p>
       <p>
         If my perspective resonates, Advisory is how we work together; Insights is how I share what
@@ -67,8 +68,9 @@ function WorkTab(): ReactNode {
         RFID Solutions, and enterprise technology teams in India.
       </p>
       <p>
-        The work spans quality strategy, automation, CI/CD adoption, governance, release confidence,
-        and distributed team leadership across customer-facing and enterprise platforms.
+        The work spans quality strategy, governance, release confidence, and distributed team
+        leadership across customer-facing and enterprise platforms. Automation and CI/CD adoption
+        support release readiness.
       </p>
 
       <h3 className={styles.tabSectionTitle}>Industries</h3>
@@ -88,8 +90,8 @@ function BackgroundTab(): ReactNode {
     <div className={styles.tabBox}>
       <h2 className={styles.tabBoxTitle}>Background</h2>
       <p className={styles.lead}>
-        A condensed arc from Quality Engineering practice through automation leadership and
-        enterprise Quality Engineering strategy in regulated banking.
+        A condensed arc from Quality Engineering practice to enterprise Quality Engineering
+        leadership in regulated banking. Automation is one capability built along that path.
       </p>
 
       <h3 className={styles.tabSectionTitle}>Career Highlights</h3>

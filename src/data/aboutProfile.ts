@@ -84,11 +84,11 @@ export function getCredentialsByTab(
 }
 
 export const careerHighlights: string[] = [
-  '14+ years in Quality Engineering, automation, and technology transformation',
+  '14+ years in Quality Engineering and technology transformation',
   'Leads a distributed team of 50+ Quality Engineers across Australia, India, and Vietnam',
   'Supports 15+ Agile squads across customer-facing and enterprise technology platforms',
   'Owns Quality Engineering strategy, governance frameworks, delivery metrics, and executive reporting',
-  'Drives automation strategy and CI/CD adoption to improve release readiness and confidence in software changes',
+  'Uses automation strategy and CI/CD adoption to improve release readiness and confidence in software changes',
   'Partners with Platform Engineering and Site Reliability Engineering on platform resilience and production stability',
 ];
 
@@ -102,7 +102,7 @@ export const backgroundEntries: BackgroundEntry[] = [
       'Lead Quality Engineering strategy, team capability, and delivery excellence across a complex banking technology portfolio',
       'Lead a distributed team of 50+ Quality Engineers across Australia, India, and Vietnam, supporting 15+ Agile squads',
       'Own Quality Engineering strategy, governance frameworks, delivery metrics, and executive reporting',
-      'Drive automation strategy and CI/CD adoption to improve delivery efficiency, release readiness, and confidence in software changes',
+      'Use automation strategy and CI/CD adoption to improve delivery efficiency, release readiness, and confidence in software changes',
       'Partner with senior technology and business leaders to align engineering practices with customer outcomes, business priorities, and risk requirements',
       'Collaborate with Platform Engineering and Site Reliability Engineering teams to strengthen platform resilience, production stability, and operational performance',
       'Build high-performing engineering teams through coaching, succession planning, capability development, and leadership mentoring',
@@ -115,12 +115,12 @@ export const backgroundEntries: BackgroundEntry[] = [
     context: 'Accenture Australia, Melbourne',
     timeline: {yearStart: 2018, yearEnd: 2021, org: 'Accenture', tier: 'architect'},
     highlights: [
-      'Led Quality Engineering, automation, and release management across large-scale transformation programs',
+      'Led Quality Engineering and release management across large-scale transformation programs',
       'Managed distributed teams delivering projects across banking, telecommunications, utilities, mining, and government sectors',
       'Built team capability through coaching, mentoring, and performance development',
-      'Delivered automation solutions using Selenium, Cucumber, REST Assured, Jenkins, and CI/CD pipelines',
-      'Supported cloud migration and technology modernisation initiatives',
       'Developed test strategies, risk assessments, and release readiness plans for enterprise programs',
+      'Supported cloud migration and technology modernisation initiatives',
+      'Delivered automation solutions using Selenium, Cucumber, REST Assured, Jenkins, and CI/CD pipelines',
     ],
   },
   {
@@ -233,7 +233,7 @@ export const profilePhotoUrl = '/img/ekta-sharma-profile.jpg';
 export const profileName = 'Ekta Sharma';
 
 export const profileHeroBio =
-  'I help enterprises build Quality Engineering practices, automation ecosystems, and release confidence that hold up across complex delivery environments.';
+  'I help enterprises build Quality Engineering practices, operating models, and release confidence that hold up across complex delivery environments.';
 
 export const profileCardBio =
-  'Engineering Manager – Quality Engineering & Strategy. Quality Engineering leadership for automation, governance, and release confidence in regulated banking.';
+  'Engineering Manager – Quality Engineering & Strategy. Quality Engineering leadership for strategy, governance, and release confidence in regulated banking.';

@@ -119,7 +119,7 @@ export default function CredentialsTab(): ReactNode {
         <h2 className={styles.title}>Credentials</h2>
         <p className={styles.lead}>
           Professional credentials across project leadership, software testing, cloud foundations,
-          automation, and banking. Education: Bachelor of Engineering, Computer Software
+          and banking. Education: Bachelor of Engineering, Computer Software
           Engineering, Apeejay College of Engineering (2008–2012).
         </p>
       </div>

@@ -186,7 +186,7 @@
 
 .caseStudyGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   gap: 0.875rem;
   margin-bottom: 1rem;
 }

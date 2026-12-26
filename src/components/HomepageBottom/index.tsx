@@ -10,7 +10,7 @@ export default function HomepageBottom(): ReactNode {
             <div className="gain-latest-insights__intro">
               <h2>Latest Insights</h2>
               <p>
-                Quality Engineering strategy, automation, testing at scale, and AI quality notes for
+                Quality Engineering strategy, delivery at scale, and AI assurance notes for
                 engineering leaders.
               </p>
             </div>

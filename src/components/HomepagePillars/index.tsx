@@ -5,28 +5,21 @@ import Link from '@docusaurus/Link';
 const pillars = [
   {
     icon: '▣',
-    title: 'Quality Engineering Strategy',
-    description: 'Operating models, governance, and transformation from QA to Quality Engineering.',
+    title: 'Quality Leadership',
+    description: 'Strategy, operating models, governance, and release confidence.',
     to: '/strategy',
     color: 'blue',
-  },
-  {
-    icon: '⚙',
-    title: 'Test Automation',
-    description: 'Automation architecture, CI/CD integration, and maintainable engineering practice.',
-    to: '/automation',
-    color: 'purple',
   },
   {
     icon: '◎',
     title: 'Testing at Scale',
     description: 'Multi-squad delivery, distributed teams, and release readiness across the estate.',
-    to: '/scale',
+    to: '/insights',
     color: 'green',
   },
   {
     icon: '◇',
-    title: 'AI Quality Engineering',
+    title: 'AI Assurance',
     description: 'Evaluation, reliability, and assurance for AI-powered applications and agents.',
     to: '/ai-quality',
     color: 'orange',
@@ -41,7 +34,8 @@ export default function HomepagePillars(): ReactNode {
           <div className="gain-home-pillars__intro">
             <h2>Core Domains</h2>
             <p>
-              Where this publication focuses: strategy, automation, testing at scale, and AI quality.
+              Where this publication focuses: Quality Leadership, testing at scale, and AI assurance.{' '}
+              <Link to="/automation">Automation</Link> is one capability inside that system.
             </p>
           </div>
         </div>
