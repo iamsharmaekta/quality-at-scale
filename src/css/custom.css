@@ -4670,20 +4670,6 @@ html.plugin-id-architecture main {
   grid-template-columns: minmax(0, 1fr) 16.5rem;
 }
 
-/* About and Advisory: two readable columns inside the same shell. */
-@media (min-width: 1100px) {
-  .gain-insights-page__main [class*='tabBox'] {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    column-gap: 2.5rem;
-    align-items: start;
-  }
-
-  .gain-insights-page__main [class*='tabBox'] > :not(p) {
-    grid-column: 1 / -1;
-  }
-}
-
 .gain-insights-tags-nav {
   display: flex;
   flex-direction: column;
