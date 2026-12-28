@@ -136,12 +136,6 @@ function ContactTab(): ReactNode {
           {advisoryEmail}
         </a>
       </p>
-      <p>
-        Mobile:{' '}
-        <a href="tel:+61431114207" className={styles.emailLink}>
-          +61 431 114 207
-        </a>
-      </p>
       <a
         href={advisoryLinkedInUrl}
         target="_blank"
