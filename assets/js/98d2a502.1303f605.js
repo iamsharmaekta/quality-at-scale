@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[8642],{18729(e,a,l){l.r(a),l.d(a,{default:()=>r});var i=l(90612),n=l(74848);function r(){return(0,n.jsx)(i.rd,{to:"/engineering-excellence/engineering-operating-models"})}}}]);

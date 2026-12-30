@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[7708],{30287(a,t,s){s.r(t),s.d(t,{default:()=>i});var l=s(90612),e=s(74848);function i(){return(0,e.jsx)(l.rd,{to:"/ai-assurance/ai-testing-strategy"})}}}]);

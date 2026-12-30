@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[3832],{34784(a,e,l){l.r(e),l.d(e,{default:()=>n});var t=l(90612),i=l(74848);function n(){return(0,i.jsx)(t.rd,{to:"/engineering-excellence/quality-engineering-strategy"})}}}]);

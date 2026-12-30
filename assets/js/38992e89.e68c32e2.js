@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[5694],{88601(a,e,l){l.r(e),l.d(e,{default:()=>t});var i=l(90612),r=l(74848);function t(){return(0,r.jsx)(i.rd,{to:"/engineering-excellence/quality-governance-risk"})}}}]);

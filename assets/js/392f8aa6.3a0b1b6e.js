@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[751],{61014(a,e,l){l.r(e),l.d(e,{default:()=>r});var t=l(90612),i=l(74848);function r(){return(0,i.jsx)(t.rd,{to:"/engineering-excellence"})}}}]);

@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[9649],{37767(a,t,s){s.r(t),s.d(t,{default:()=>u});var l=s(90612),r=s(74848);function u(){return(0,r.jsx)(l.rd,{to:"/ai-assurance/prompt-testing"})}}}]);

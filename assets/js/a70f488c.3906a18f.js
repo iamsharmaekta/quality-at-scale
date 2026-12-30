@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkquality_at_scale)?globalThis.webpackChunkquality_at_scale:globalThis.webpackChunkquality_at_scale=[]).push([[170],{20217(a,e,l){l.r(e),l.d(e,{default:()=>n});var s=l(90612),c=l(74848);function n(){return(0,c.jsx)(s.rd,{to:"/engineering-excellence/release-confidence-assurance"})}}}]);
