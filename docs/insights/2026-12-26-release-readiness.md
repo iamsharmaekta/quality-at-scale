@@ -4,12 +4,12 @@ description: Evidence, risk, and go-live decisions leaders can defend.
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - release-confidence
   - pov
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Release Confidence.
 
 Evidence, risk, and go-live decisions leaders can defend.
 

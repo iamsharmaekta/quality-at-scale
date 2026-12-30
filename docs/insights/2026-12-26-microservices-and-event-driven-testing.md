@@ -4,12 +4,12 @@ description: Contracts, integration, and failure modes beyond the UI.
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - test-automation
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Automation.
 
 Contracts, integration, and failure modes beyond the UI.
 

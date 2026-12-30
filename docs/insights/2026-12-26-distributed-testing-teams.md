@@ -4,12 +4,12 @@ description: Standards and collaboration across locations and vendors.
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - operating-models
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Operating Models.
 
 Standards and collaboration across locations and vendors.
 

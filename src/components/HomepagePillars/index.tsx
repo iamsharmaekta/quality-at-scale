@@ -5,30 +5,26 @@ import Link from '@docusaurus/Link';
 const pillars = [
   {
     icon: '▣',
-    title: 'Quality Leadership',
-    description: 'Strategy, operating models, governance, and release confidence.',
-    to: '/strategy',
+    title: 'Engineering Excellence',
+    description:
+      'Engineering strategy, leadership, operating models, governance, metrics, and release confidence for reliable enterprise delivery.',
+    to: '/engineering-excellence',
     color: 'blue',
-  },
-  {
-    icon: '◎',
-    title: 'Testing at Scale',
-    description: 'Multi-squad delivery, distributed teams, and release readiness across the estate.',
-    to: '/insights',
-    color: 'green',
   },
   {
     icon: '⚙',
     title: 'Automation',
-    description: 'Ownership, CI/CD, and release evidence from automated checks.',
-    to: '/insights',
+    description:
+      'Test automation strategy, UI and API automation, CI/CD, continuous testing, and scalable automation frameworks.',
+    to: '/automation',
     color: 'purple',
   },
   {
     icon: '◇',
     title: 'AI Assurance',
-    description: 'Evaluation, reliability, and assurance for AI-powered applications and agents.',
-    to: '/ai-quality',
+    description:
+      'AI testing strategy, LLM evaluation, agentic AI testing, prompt testing, reliability, and safety.',
+    to: '/ai-assurance',
     color: 'orange',
   },
 ] as const;
@@ -41,8 +37,7 @@ export default function HomepagePillars(): ReactNode {
           <div className="gain-home-pillars__intro">
             <h2>Core Domains</h2>
             <p>
-              Where this publication focuses: Quality Leadership, testing at scale, automation, and AI
-              assurance.
+              Three knowledge pillars: Engineering Excellence, Automation, and AI Assurance.
             </p>
           </div>
         </div>

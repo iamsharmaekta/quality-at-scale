@@ -37,6 +37,43 @@
   align-items: center;
 }
 
+.breadcrumbs {
+  margin: 0 0 0.85rem;
+}
+
+.breadcrumbList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 0.875rem;
+  color: var(--gain-text-muted);
+}
+
+.breadcrumbItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breadcrumbItem:not(:last-child)::after {
+  content: '/';
+  color: var(--gain-text-muted);
+}
+
+.breadcrumbLink {
+  color: var(--gain-text-muted);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.breadcrumbLink:hover {
+  color: var(--gain-blue);
+  text-decoration: none;
+}
+
 @media (max-width: 996px) {
   .page {
     flex-direction: column;

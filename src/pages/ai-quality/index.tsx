@@ -1,7 +1,6 @@
 import type {ReactNode} from 'react';
-import DomainPage from '@site/src/components/DomainPage';
-import {domainPages} from '@site/src/data/domainPages';
+import {Redirect} from '@docusaurus/router';
 
-export default function AiQuality(): ReactNode {
-  return <DomainPage config={domainPages['ai-quality']} />;
+export default function RedirectAiQuality(): ReactNode {
+  return <Redirect to="/ai-assurance" />;
 }

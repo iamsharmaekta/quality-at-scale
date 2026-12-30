@@ -9,7 +9,6 @@ import {
   leadershipScale,
   linkedInProfileUrl,
   profileCardBio,
-  profileHeroBio,
   profileName,
   profilePhotoUrl,
 } from '@site/src/data/aboutProfile';
@@ -19,17 +18,22 @@ export default function Home(): ReactNode {
   return (
     <Layout
       title={siteConfig.title}
-      description="Quality Engineering leader for strategy, operating models, release confidence, and AI assurance. Building in public at ektasharma.dev.">
+      description="Engineering strategy, intelligent quality, and confidence in software delivery. Engineering Excellence explores Quality Engineering strategy, operating models, intelligent automation, AI assurance, technology governance, and release confidence.">
       <header className="gain-hero">
         <div className="container">
           <div className="gain-hero__grid">
             <div className="gain-hero__main">
               <h1 className="gain-hero__title">
-                Quality Engineering leader for strategy, operating models, and release confidence.
+                Engineering strategy, intelligent quality, and confidence in software delivery.
               </h1>
               <p className="gain-hero__subtitle">
-                {profileHeroBio} Quality at Scale is the publication for Quality Engineering
-                strategy, delivery at scale, and AI assurance.
+                I explore how organisations build engineering capabilities that deliver reliable,
+                secure and high-quality software in an increasingly automated and AI-driven world.
+              </p>
+              <p className="gain-hero__subtitle">
+                Engineering Excellence is a platform for exploring Quality Engineering strategy,
+                modern engineering operating models, intelligent automation, AI assurance,
+                technology governance and release confidence across complex enterprise environments.
               </p>
               <ul className="gain-hero__scale" aria-label="Leadership scale">
                 {leadershipScale.map((item) => (

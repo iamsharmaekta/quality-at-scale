@@ -11,15 +11,22 @@ export type SectionNavItem = {
   href: string;
 };
 
+export type SectionBreadcrumb = {
+  label: string;
+  href?: string;
+};
+
 type SectionPageLayoutProps = {
   title: string;
   subtitle: string;
+  description?: string;
   sectionLabel: string;
   navItems?: SectionNavItem[];
   activeHref?: string;
   profileImage?: {src: string; alt: string};
   hideNav?: boolean;
   backLink?: ContextualBackLinkConfig;
+  breadcrumbs?: SectionBreadcrumb[];
   children: ReactNode;
 };
 
@@ -30,17 +37,39 @@ function scrollToSection(id: string): void {
 export default function SectionPageLayout({
   title,
   subtitle,
+  description,
   sectionLabel,
   navItems = [],
   activeHref = '',
   profileImage,
   hideNav = false,
   backLink,
+  breadcrumbs,
   children,
 }: SectionPageLayoutProps): ReactNode {
   const header = (
     <div className={clsx('gain-doc-header', hideNav && 'gain-insights-header')}>
       {backLink ? <ContextualBackLink {...backLink} /> : null}
+      {breadcrumbs && breadcrumbs.length > 0 ? (
+        <nav className={styles.breadcrumbs} aria-label="Breadcrumb">
+          <ol className={styles.breadcrumbList}>
+            {breadcrumbs.map((crumb, index) => {
+              const isLast = index === breadcrumbs.length - 1;
+              return (
+                <li key={`${crumb.label}-${index}`} className={styles.breadcrumbItem}>
+                  {crumb.href && !isLast ? (
+                    <Link to={crumb.href} className={styles.breadcrumbLink}>
+                      {crumb.label}
+                    </Link>
+                  ) : (
+                    <span aria-current={isLast ? 'page' : undefined}>{crumb.label}</span>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+        </nav>
+      ) : null}
       <h1 className="gain-doc-title">{title}</h1>
       <div className={clsx('gain-doc-intro', profileImage && styles.docIntroWithPhoto)}>
         {profileImage ? (
@@ -62,7 +91,7 @@ export default function SectionPageLayout({
 
   if (hideNav) {
     return (
-      <Layout title={title}>
+      <Layout title={title} description={description ?? subtitle}>
         <div className="gain-insights-page">
           <div className="gain-insights-page__inner">
             <main className="gain-insights-page__main">
@@ -76,7 +105,7 @@ export default function SectionPageLayout({
   }
 
   return (
-    <Layout title={title}>
+    <Layout title={title} description={description ?? subtitle}>
       <div className={styles.page}>
         <aside className="gain-sidebar">
           <div className="gain-sidebar__label">{sectionLabel}</div>
@@ -103,7 +132,8 @@ export default function SectionPageLayout({
                   className={clsx(
                     'gain-sidebar__link',
                     activeHref === item.href && 'gain-sidebar__link--active',
-                  )}>
+                  )}
+                  aria-current={activeHref === item.href ? 'page' : undefined}>
                   {item.label}
                 </Link>
               );

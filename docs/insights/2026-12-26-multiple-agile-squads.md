@@ -4,12 +4,12 @@ description: Quality ownership and integration across independently delivering t
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - operating-models
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Operating Models.
 
 Quality ownership and integration across independently delivering teams.
 

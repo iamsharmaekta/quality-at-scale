@@ -21,6 +21,17 @@ export const TYPE_TAG_LABELS: Record<TypeTagId, string> = {
   exp: 'EXP',
 };
 
+export const PILLAR_TAG_IDS = [
+  'qe-strategy',
+  'operating-models',
+  'quality-governance',
+  'release-confidence',
+  'test-automation',
+  'ai-quality',
+] as const;
+
+export type PillarTagId = (typeof PILLAR_TAG_IDS)[number];
+
 function tagTo(id: string): string {
   return `/insights/tags/${id}`;
 }
@@ -32,10 +43,11 @@ export const INSIGHT_TAG_GROUPS: TagGroup[] = [
     tags: [
       {id: 'all', label: 'All', to: '/insights'},
       {id: 'qe-strategy', label: 'QE Strategy', to: tagTo('qe-strategy')},
+      {id: 'operating-models', label: 'Operating Models', to: tagTo('operating-models')},
+      {id: 'quality-governance', label: 'Quality Governance', to: tagTo('quality-governance')},
+      {id: 'release-confidence', label: 'Release Confidence', to: tagTo('release-confidence')},
       {id: 'test-automation', label: 'Automation', to: tagTo('test-automation')},
-      {id: 'testing-at-scale', label: 'Testing at Scale', to: tagTo('testing-at-scale')},
       {id: 'ai-quality', label: 'AI Assurance', to: tagTo('ai-quality')},
-      {id: 'playbooks-frameworks', label: 'Playbooks', to: tagTo('playbooks-frameworks')},
     ],
   },
   {
@@ -51,4 +63,8 @@ export const INSIGHT_TAG_GROUPS: TagGroup[] = [
 
 export function findTypeTag(tagIds: string[]): TypeTagId | undefined {
   return TYPE_TAG_IDS.find((id) => tagIds.includes(id));
+}
+
+export function tagIdFromPermalink(permalink: string): string {
+  return permalink.split('/').filter(Boolean).pop() ?? '';
 }

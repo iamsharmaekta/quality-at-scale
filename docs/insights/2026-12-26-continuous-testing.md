@@ -4,12 +4,12 @@ description: Quality signals that arrive during delivery, not after it.
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - test-automation
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Automation.
 
 Quality signals that arrive during delivery, not after it.
 

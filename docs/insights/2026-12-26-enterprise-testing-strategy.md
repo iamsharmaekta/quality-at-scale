@@ -4,12 +4,12 @@ description: A structured approach to risk, coverage, and release evidence.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - qe-strategy
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Quality Engineering Strategy.
 
 A structured approach to risk, coverage, and release evidence.
 

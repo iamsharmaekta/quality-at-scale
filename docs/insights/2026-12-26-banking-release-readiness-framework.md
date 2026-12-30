@@ -4,12 +4,12 @@ description: Evidence and decision criteria for regulated releases.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - release-confidence
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Release Confidence.
 
 Evidence and decision criteria for regulated releases.
 

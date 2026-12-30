@@ -232,7 +232,7 @@ To keep an article off the live site, leave `draft: true` in the file.
 
 | Path | What it is |
 | --- | --- |
-| `src/pages/` | Home, About, Advisory, Quality Leadership (`/strategy`), Automation, AI Assurance |
+| `src/pages/` | Home, About, Advisory, Engineering Excellence (`/engineering-excellence` and its topic overviews), Automation (`/automation` and its overview pages), AI Assurance (`/ai-assurance` and its overview pages) |
 | `docs/insights/` | Insights articles, shown at `/insights` on the site |
 | `static/CNAME` | Custom domain name (`ektasharma.dev`) |
 | `static/img/` | Images used on the site |

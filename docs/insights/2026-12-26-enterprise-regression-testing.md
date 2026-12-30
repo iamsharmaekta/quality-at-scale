@@ -4,12 +4,12 @@ description: What must still be proven when the estate is too large for exhausti
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - release-confidence
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Release Confidence.
 
 What must still be proven when the estate is too large for exhaustive retesting.
 

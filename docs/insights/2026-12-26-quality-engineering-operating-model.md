@@ -4,12 +4,12 @@ description: Roles, governance, and ways of working for enterprise QE.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - operating-models
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Operating Models.
 
 Roles, governance, and ways of working for enterprise QE.
 

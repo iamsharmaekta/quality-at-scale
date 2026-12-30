@@ -1,30 +1,26 @@
 qe-strategy:
-  label: QE Strategy & Leadership
-  description: Enterprise transformation, operating models, and quality leadership.
+  label: Quality Engineering Strategy
+  description: Direction, transformation, and how quality becomes a delivery capability.
+
+operating-models:
+  label: Operating Models
+  description: Roles, decision rights, and ways of working across squads and platforms.
+
+quality-governance:
+  label: Quality Governance
+  description: Standards, controls, accountability, metrics, and audit evidence.
+
+release-confidence:
+  label: Release Confidence
+  description: Risk, coverage, evidence, and go-live decisions leaders can defend.
 
 test-automation:
-  label: Test Automation Engineering
-  description: Frameworks, tools, and implementation of scalable automation.
-
-testing-at-scale:
-  label: Testing at Scale
-  description: Enterprise testing, distributed delivery, and release confidence.
-
-performance-reliability:
-  label: Performance & Reliability
-  description: Performance, resilience, and non-functional testing.
+  label: Automation
+  description: Automation strategy, frameworks, UI, API, and continuous testing in CI/CD.
 
 ai-quality:
-  label: AI Quality Engineering
-  description: LLM, RAG, agent evaluation, and continuous AI assurance.
-
-tools-technology:
-  label: Tools & Technology
-  description: Practical tool guides and comparisons.
-
-playbooks-frameworks:
-  label: Playbooks & Frameworks
-  description: Reusable enterprise Quality Engineering methodologies.
+  label: AI Assurance
+  description: AI testing strategy, LLM evaluation, agents, prompts, reliability, and safety.
 
 pov:
   label: Point of View

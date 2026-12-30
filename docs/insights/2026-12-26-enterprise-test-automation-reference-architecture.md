@@ -4,12 +4,12 @@ description: A target shape for automation that has to run in CI/CD.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - test-automation
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Automation.
 
 A target shape for automation that has to run in CI/CD.
 

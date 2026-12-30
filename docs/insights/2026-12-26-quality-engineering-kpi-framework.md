@@ -4,12 +4,12 @@ description: Measures that support leadership decisions.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - quality-governance
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Quality Governance.
 
 Measures that support leadership decisions.
 

@@ -4,12 +4,12 @@ description: A practical view of automation capability over time.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - test-automation
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from Automation.
 
 A practical view of automation capability over time.
 

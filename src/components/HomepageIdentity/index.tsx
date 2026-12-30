@@ -6,7 +6,7 @@ const capabilities = [
   {
     letter: 'S',
     name: 'Strategy',
-    keywords: 'Operating models, governance, transformation',
+    keywords: 'Operating models, Quality Governance, transformation',
     color: 'g',
   },
   {

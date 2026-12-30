@@ -4,12 +4,12 @@ description: How evaluation, guardrails, and observability fit together.
 authors:
   - iamsharmaekta
 tags:
-  - playbooks-frameworks
+  - ai-quality
   - arch
 draft: true
 ---
 
-This Insights idea came from Playbooks and Frameworks.
+This Insights idea came from AI Assurance.
 
 How evaluation, guardrails, and observability fit together.
 

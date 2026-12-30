@@ -4,12 +4,12 @@ description: Non-functional confidence for systems that have to stay up.
 authors:
   - iamsharmaekta
 tags:
-  - testing-at-scale
+  - release-confidence
   - exp
 draft: true
 ---
 
-This Insights idea came from Testing at Scale.
+This Insights idea came from Release Confidence.
 
 Non-functional confidence for systems that have to stay up.
 
